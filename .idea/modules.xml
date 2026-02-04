@@ -4,7 +4,11 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/AJP/AJP.iml" filepath="$PROJECT_DIR$/AJP/AJP.iml" />
       <module fileurl="file://$PROJECT_DIR$/Array/Array.iml" filepath="$PROJECT_DIR$/Array/Array.iml" />
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/DSA/DSA-CLG-CLASS.iml" filepath="$PROJECT_DIR$/DSA/DSA-CLG-CLASS.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/DSA-CLG_CLASS/DSA-CLG_CLASS.iml" filepath="$PROJECT_DIR$/DSA-CLG_CLASS/DSA-CLG_CLASS.iml" />
+>>>>>>> master
       <module fileurl="file://$PROJECT_DIR$/Dynamic/Dynamic.iml" filepath="$PROJECT_DIR$/Dynamic/Dynamic.iml" />
       <module fileurl="file://$PROJECT_DIR$/JavaPractice.iml" filepath="$PROJECT_DIR$/JavaPractice.iml" />
     </modules>

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 
@@ -17,4 +18,7 @@ public class methodRefrence {
         int1 i1 = Demo::display;
         i1.show();
     }
+=======
+public class methodRefrence {
+>>>>>>> master
 }
