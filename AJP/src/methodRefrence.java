@@ -1,6 +1,3 @@
-
-
-
 @FunctionalInterface
 interface int1{
     void show();
