@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.Arrays;
 
-public class arraylist {
+public class arraylist1 {
     public static void main(String[] args) {
 
         // ====== 1. DECLARATION ======
