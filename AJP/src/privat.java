@@ -4,7 +4,7 @@ interface inter4{
         System.out.println("Khandani Garib saala Balance dekhega");
     }
     default void deposit(){
-        System.out.println("Udhaar vapis kar pehle");
+        System.out.println("Udhaar vapis kar pehle fir jama kariyo");
         checkBalance();
     }
 }
